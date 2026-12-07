@@ -54,19 +54,19 @@ namespace GHCardsApp
         {
             InitializeComponent();
 
-            //currentTable = "Gloomhaven_Cards";
-            currentTable = "Frosthaven";
-            sql = "SELECT CardPicture FROM Frosthaven";
-            //foreach (Control control in this.Controls)
-            //{
-              //  if (control is RadioButton)
-               // {
-                //    gloomControls.Add(control);
-               // }
+            currentTable = "Gloomhaven_Cards";
+            //currentTable = "Frosthaven";
+            //sql = "SELECT CardPicture FROM Frosthaven";
+            foreach (Control control in this.Controls)
+            {
+                if (control is RadioButton)
+                {
+                    gloomControls.Add(control);
+                }
 
-            //}
-            //searchBar();
-            //ClassSwitch(selectedOption);
+            }
+            searchBar();
+            ClassSwitch(selectedOption);
             GeneratePictureBoxes(Query(sql, connectionString));
         }
 
@@ -530,24 +530,6 @@ namespace GHCardsApp
             radioButton4.BackgroundImage = Properties.Resources.RG;
             radioButton4.Tag = CardClass.RedGuard;
             radioButton4.Visible = true;
-
-   
-            radioButton5.Visible = false;
-            radioButton6.Visible = false;
-            radioButton7.Visible = false;           
-            radioButton8.Visible = false;
-            radioButton9.Visible = false;
-            radioButton10.Visible = false;
-            radioButton11.Visible = false;
-            radioButton12.Visible = false;
-            radioButton13.Visible = false;
-            radioButton14.Visible = false;
-            radioButton15.Visible = false;
-            radioButton16.Visible = false;
-            radioButton17.Visible = false;
-            radioButton18.Visible = false;
-            radioButton19.Visible = false;
-
 
 
         }
